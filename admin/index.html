@@ -8,12 +8,12 @@
   <meta name="theme-color" content="#102445" />
   <title>Administración · TecnologíaInsti</title>
   <link rel="icon" href="../assets/favicon-tecnologiainsti.png" type="image/png" />
-  <link rel="stylesheet" href="./admin.css?v=56" /><link rel="stylesheet" href="./themes-v58.css?v=58" />
+  <link rel="stylesheet" href="./admin.css?v=56" /><link rel="stylesheet" href="./rich-editor-v61.css?v=61" /><link rel="stylesheet" href="../assets/post-rich-v61.css?v=61" /><link rel="stylesheet" href="./themes-v58.css?v=58" />
   <script src="../assets/menu-config.js?v=51"></script>
-  <script src="../assets/post-format.js?v=52"></script>
+  <script src="../assets/post-format.js?v=61"></script>
   <script src="../assets/post-visibility.js?v=54"></script>
   <script src="../assets/ti-search-v56.js?v=57"></script>
-  <script src="../assets/themes-v58.js?v=58"></script><script src="./sitemap-v59.js?v=59"></script><script defer src="./admin.js?v=59"></script>
+  <script src="../assets/themes-v58.js?v=58"></script><script src="./sitemap-v59.js?v=59"></script><script defer src="./admin.js?v=59"></script><script defer src="./rich-editor-v61.js?v=61"></script>
 </head>
 <body>
   <header class="topbar">
@@ -114,6 +114,35 @@
               <button type="button" data-format="numbers" title="Lista numerada">1. Lista</button>
               <span class="format-separator" aria-hidden="true"></span>
               <button type="button" data-format="link" title="Insertar enlace (Ctrl+K)">🔗 Enlace</button>
+            </div>
+            <!-- TecnologíaInsti V61 · Controles avanzados integrados en el editor original -->
+            <div id="tiRichTools" class="ti-rich-tools" aria-label="Edición avanzada del texto">
+              <div class="ti-rich-fast">
+                <label>Fuente <select id="tiFont" data-ti-inline="font" title="Selecciona texto y elige tipografía"><option value="Sistema">Sistema</option><option value="Arial">Arial</option><option value="Verdana">Verdana</option><option value="Georgia">Georgia</option><option value="Trebuchet MS">Trebuchet</option><option value="Times New Roman">Times</option><option value="Courier New">Monoespaciada</option></select></label>
+                <label>Tamaño <select id="tiSize" data-ti-inline="size" title="Tamaño del texto seleccionado"><option value="12">12</option><option value="14">14</option><option value="16" selected>16</option><option value="18">18</option><option value="20">20</option><option value="22">22</option><option value="24">24</option><option value="28">28</option><option value="32">32</option><option value="36">36</option></select></label>
+                <label class="ti-color-option">Letra <input id="tiFontColor" type="color" value="#145dc5" aria-label="Elegir color de letra" /></label><button type="button" data-ti-action="color" title="Aplicar color al texto seleccionado">Aplicar color</button>
+                <label class="ti-color-option">Resaltar <input id="tiMarkColor" type="color" value="#fff0a8" aria-label="Elegir color del resaltador" /></label><button type="button" data-ti-action="mark" title="Resaltar texto seleccionado">Resaltar</button>
+                <button type="button" data-ti-action="undo" title="Deshacer último cambio">↶ Deshacer</button><button type="button" data-ti-action="redo" title="Rehacer último cambio">↷ Rehacer</button>
+              </div>
+              <details class="ti-rich-group"><summary>☷ Párrafos e interlineado</summary>
+                <div class="ti-rich-group-content">
+                  <label>Alineación <select data-ti-paragraph="align"><option value="left">Izquierda</option><option value="center">Centrada</option><option value="right">Derecha</option><option value="justify">Justificada</option></select></label>
+                  <label>Interlineado <select data-ti-paragraph="line"><option value="1">1,0</option><option value="1.15">1,15</option><option value="1.25">1,25</option><option value="1.5" selected>1,5</option><option value="1.75">1,75</option><option value="2">2,0</option><option value="2.25">2,25</option><option value="2.5">2,5</option></select></label>
+                  <label>Espacio antes <select data-ti-paragraph="before"><option value="0">0 px</option><option value="4">4 px</option><option value="8">8 px</option><option value="12">12 px</option><option value="16">16 px</option><option value="20">20 px</option><option value="24">24 px</option><option value="32">32 px</option></select></label>
+                  <label>Espacio después <select data-ti-paragraph="after"><option value="0">0 px</option><option value="4">4 px</option><option value="8" selected>8 px</option><option value="12">12 px</option><option value="16">16 px</option><option value="20">20 px</option><option value="24">24 px</option><option value="32">32 px</option></select></label>
+                  <label>Sangría <select data-ti-paragraph="indent"><option value="0">Sin sangría</option><option value="12">12 px</option><option value="24">24 px</option><option value="36">36 px</option><option value="48">48 px</option></select></label>
+                </div>
+              </details>
+              <details class="ti-rich-group"><summary>⊞ Insertar elementos y plantillas</summary>
+                <div class="ti-rich-group-content">
+                  <button type="button" data-ti-action="table">▦ Tabla</button><button type="button" data-ti-action="image">▧ Imagen en el texto</button>
+                  <button type="button" data-ti-action="sup">x² Superíndice</button><button type="button" data-ti-action="sub">x₂ Subíndice</button>
+                  <label>Recuadro <select id="tiNoticeType"><option value="nota">Nota</option><option value="aviso">Aviso</option><option value="consejo">Consejo</option><option value="actividad">Actividad</option><option value="reto">Reto PRO</option></select></label><button type="button" data-ti-action="notice">Añadir recuadro</button>
+                  <label>Plantilla <select id="tiTemplate"><option value="actividad">Actividad práctica</option><option value="publicacion">Publicación educativa</option><option value="retos">Bronce · Plata · PRO</option></select></label><button type="button" data-ti-action="template">Insertar plantilla</button>
+                  <button type="button" data-ti-action="clean">Quitar formato seleccionado</button><button type="button" data-ti-action="find">Buscar y reemplazar</button>
+                </div>
+              </details>
+              <div class="ti-rich-status"><span id="tiWordCount" aria-live="polite">0 palabras</span><button type="button" data-ti-action="mobile" aria-pressed="false" title="Alternar vista previa móvil">▯ Vista móvil / escritorio</button></div>
             </div>
             <textarea id="postContent" rows="11" required placeholder="Escribe aquí. Selecciona una frase y usa la barra para poner negrita, cursiva o un enlace."></textarea>
             <p class="hint">Selecciona el texto que quieras destacar y pulsa el botón de formato. El resultado aparecerá en la vista previa. Los enlaces del texto serán clicables en la web.</p>

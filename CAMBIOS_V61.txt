@@ -1,0 +1,11 @@
+TECNOLOGÍA INSTI · V61 · 04/12/2026
+Base: V60_WEB_COMPLETA_GITHUB aportada por el usuario.
+
+- Editor de publicaciones de /admin/: controles de fuente, tamaño, color, resaltado y super/subíndice.
+- Párrafos: alineación, interlineado (1 a 2,5), sangría y espacios antes/después.
+- Insertar en el texto: tablas, imágenes, recuadros docentes y plantillas.
+- Buscar/reemplazar, limpieza de formato, deshacer/rehacer de acciones avanzadas y vista móvil.
+- Formato seguro en /admin/ y páginas públicas mediante assets/post-format.js y CSS V61.
+- Conservados panel GitHub, entradas, enlaces, galerías, menús, temas, sitemap y generador PRA V1.7.
+- Compatibilidad: comparadas las 24 publicaciones de assets/posts.js (salida HTML idéntica).
+- No se ha subido automáticamente a GitHub.

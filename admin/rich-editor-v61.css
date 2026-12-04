@@ -1,0 +1,20 @@
+/* TecnologíaInsti V61 · mejora incremental, aislada del resto del panel V60 */
+.ti-rich-tools{border:1px solid #c8d9e5;border-top:0;background:#f8fbfd;padding:10px 11px 8px;display:grid;gap:8px;font-size:12px;color:#213e5c}
+.ti-rich-tools button,.ti-rich-tools select{font:inherit;border:1px solid #cbdce8;background:white;color:#1c3e57;min-height:34px;border-radius:8px;padding:5px 9px;max-width:100%}
+.ti-rich-tools button{cursor:pointer;font-weight:650;white-space:normal}
+.ti-rich-tools button:hover,.ti-rich-tools button:focus-visible{border-color:#0f9f92;background:#e8f9f3}
+.ti-rich-tools label{display:flex;align-items:center;gap:6px;min-width:0;font-weight:650}
+.ti-rich-fast,.ti-rich-group-content,.ti-rich-status{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.ti-rich-fast label select{max-width:142px}.ti-rich-fast label:nth-child(2) select{max-width:75px}
+.ti-rich-tools input[type=color]{border:1px solid #c9dce6;padding:2px;width:40px;height:34px;cursor:pointer;background:white;border-radius:7px}
+.ti-rich-group{border:1px solid #d5e6ef;background:#fff;border-radius:9px;overflow:hidden}
+.ti-rich-group summary{padding:9px 11px;background:#eef7fa;cursor:pointer;font-weight:750;color:#164b64;user-select:none}
+.ti-rich-group[open] summary{border-bottom:1px solid #dce8f0}
+.ti-rich-group-content{padding:12px 10px;gap:10px}
+.ti-rich-group-content label{font-size:12px}
+.ti-rich-group-content label select{max-width:180px}
+.ti-rich-status{justify-content:space-between;font-size:11px;color:#6b7e91}
+.ti-rich-status button{background:transparent;min-height:27px;font-size:11px}
+.rich-field #postContent{border-top:1px solid #ccdbe6;border-radius:0 0 11px 11px;min-height:260px;resize:vertical}
+.ti-preview-mobile{max-width:385px;margin:12px auto!important;border:1px solid #d5e0e8;border-radius:18px!important;box-shadow:0 14px 28px #112c4514;background:white;min-height:160px}
+@media(max-width:640px){.ti-rich-fast{align-items:stretch}.ti-rich-tools label{flex-wrap:wrap}.ti-rich-status{align-items:stretch}.ti-rich-status button{flex:1}}

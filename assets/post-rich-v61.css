@@ -1,0 +1,15 @@
+/* TecnologíaInsti V61 · solo para elementos enriquecidos en publicaciones */
+.ti-inline-img{display:block;width:auto;max-width:100%;height:auto;max-height:640px;object-fit:contain;margin:16px auto;border-radius:12px}
+.ti-table-wrap{max-width:100%;overflow-x:auto;margin:20px 0;border-radius:11px;border:1px solid #d5e4ed}
+.ti-rich-table{width:100%;border-collapse:collapse;font-size:.95em;min-width:330px}
+.ti-rich-table th,.ti-rich-table td{border-bottom:1px solid #dde7ee;border-right:1px solid #e1eaf0;padding:10px 12px;text-align:left;vertical-align:top}
+.ti-rich-table th{background:#e8f6f5;color:#103d51;font-weight:750}
+.ti-rich-table tbody tr:nth-child(even){background:#f7fbfd}
+.ti-rich-table th:last-child,.ti-rich-table td:last-child{border-right:0}
+.ti-rich-table tr:last-child td{border-bottom:0}
+.ti-callout{padding:15px 19px;margin:20px 0;border-radius:12px;border:1px solid #c4e5e3;border-left:5px solid #198b85;background:#f1faf9;color:#1c4552}
+.ti-callout p{margin:8px 0;line-height:1.55}.ti-callout h2,.ti-callout h3{margin:8px 0 10px}
+.ti-callout-aviso{border-color:#f1d7bc;border-left-color:#e29a37;background:#fff8ee}
+.ti-callout-reto{border-color:#d6d5f5;border-left-color:#766ad4;background:#f7f6ff}
+.ti-callout-actividad{border-color:#c8def7;border-left-color:#327ac6;background:#f2f7ff}
+.ti-callout-consejo{border-color:#bfe7d2;border-left-color:#25a772;background:#f0fbf4}

@@ -711,9 +711,12 @@
     last=valueLineEnd(textarea.value,last);
     const lines=textarea.value.slice(first,last).split('\n');
     const formatted=lines.map((line,i)=>{
-      if(command==='heading')return '## '+line.replace(/^#{2,3}\s+/, '');
-      if(command==='bullets')return '- '+line.replace(/^(?:[-*•]|\d{1,3}[.)])\s+/, '');
-      if(command==='numbers')return (i+1)+'. '+line.replace(/^(?:[-*•]|\d{1,3}[.)])\s+/, '');
+      // V61: conservar atributos de párrafo al convertir en título o lista.
+      const marker=line.match(/^(\[p\s+[^\]\n]+\]\s*)/);
+      const prefix=marker?marker[1]:"",body=marker?line.slice(prefix.length):line;
+      if(command==='heading')return prefix+'## '+body.replace(/^#{2,3}\s+/, '');
+      if(command==='bullets')return prefix+'- '+body.replace(/^(?:[-*•]|\d{1,3}[.)])\s+/, '');
+      if(command==='numbers')return prefix+(i+1)+'. '+body.replace(/^(?:[-*•]|\d{1,3}[.)])\s+/, '');
       return line;
     }).join('\n');
     textarea.setRangeText(formatted,first,last,'select');
