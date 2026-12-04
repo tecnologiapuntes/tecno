@@ -168,6 +168,30 @@
       "published": 1,
       "tags": [],
       "image": "assets/posts/web-generador-de-pra-para-seneca-simplifica-la-elabo-mwwgnjyj-mwwgnk2d-quwpacp.webp"
+    },
+    {
+      "id": "web-lleva-pasapalabra-a-tu-aula-con-rosco-lab-mx9bvgda",
+      "title": "¡LLEVA PASAPALABRA A TU AULA CON ROSCO LAB! 🎮🚀",
+      "category": "Utilidades Séneca",
+      "excerpt": "🎮🚀 ¡LLEVA PASAPALABRA A TU AULA CON ROSCO LAB! ¿Te imaginas poder crear tus propios roscos educativos sobre cualquier tema, materia o nivel en pocos minutos? Después de muchas horas de trabajo, pruebas y mejoras, os presento ROS",
+      "created": "2026-12-04",
+      "content": "🎮🚀 ¡LLEVA PASAPALABRA A TU AULA CON ROSCO LAB!\n¿Te imaginas poder crear tus propios roscos educativos sobre cualquier tema, materia o nivel en pocos minutos?\nDespués de muchas horas de trabajo, pruebas y mejoras, os presento **ROSCO LAB**, una herramienta web creada por un docente para docentes, con el objetivo de facilitar la gamificación y el aprendizaje activo en el aula.\n\n🆓 100 % gratuita.\n🔓 Sin registro.\n🚫 Sin publicidad.\n🤖 Con IA o sin IA.\n\n🎯 **¿QUÉ PUEDES HACER CON ROSCO LAB?**\n✅ Crear tus propios roscos de forma manual.\n✅ Generar preguntas con ChatGPT, Gemini o Claude a partir de un tema, PDF o apuntes.\n✅ Importar preguntas directamente desde Word o Excel, sin utilizar IA.\n✅ Personalizar las letras, los niveles de dificultad y los bancos de preguntas.\n✅ Añadir imágenes a las preguntas.\n✅ Revisar, corregir y mejorar las preguntas.\n✅ Combinar roscos que hayas creado anteriormente.\n\n🏆 **¡CONVIERTE TU AULA EN UN CONCURSO!**\n🔹 Juego individual o cooperativo.\n🔹 Duelo entre equipos con preguntas diferentes.\n🔹 Dos roscos simultáneos.\n🔹 Modos supervivencia y entrenamiento.\n🔹 Cronómetros, sonidos y diferentes temas visuales.\n🔹 Modo adaptado a la PDI.\n\n🖨️ **¡TAMBIÉN SIN PANTALLAS!**\nPuedes generar fichas para el alumnado, roscos imprimibles, solucionarios y tarjetas recortables con seis diseños diferentes.\nAdemás, puedes exportar tus preguntas a Word o Excel y descargar tus juegos para compartirlos y jugar sin conexión.\n\n📚 Ideal para Infantil, Primaria, Secundaria, Bachillerato y cualquier materia.\n🌐 **¡PRUÉBALO AHORA!**\nhttps://tecnologiapuntes.github.io/roscoLAB/\n\n💬 ¿Qué otros juegos educativos te gustaría que desarrollara? ¡Te leo en los comentarios!\n\n#RoscoLAB #Pasapalabra #Gamificación #RecursosEducativos #InnovaciónEducativa #InteligenciaArtificial #TecnologíaEducativa #Educación #Docentes #Profesores #AprendizajeActivo #HerramientasDocentes #CompetenciaDigital #TecnologíaInsti",
+      "sourceLinks": [
+        {
+          "label": "CLIC AQUÍ",
+          "url": "https://tecnologiapuntes.github.io/roscoLAB/"
+        }
+      ],
+      "published": 1,
+      "tags": [],
+      "image": "assets/posts/web-lleva-pasapalabra-a-tu-aula-con-rosco-lab-mx9bvgda-mx9bvghs-nf0czv5.webp",
+      "images": [
+        "assets/posts/web-lleva-pasapalabra-a-tu-aula-con-rosco-lab-mx9bvgda-mx9bvghs-nf0czv5.webp",
+        "assets/posts/web-lleva-pasapalabra-a-tu-aula-con-rosco-lab-mx9bvgda-mx9bvglr-vfpg0pw.webp",
+        "assets/posts/web-lleva-pasapalabra-a-tu-aula-con-rosco-lab-mx9bvgda-mx9bvgq1-q5yibd5.webp",
+        "assets/posts/web-lleva-pasapalabra-a-tu-aula-con-rosco-lab-mx9bvgda-mx9bvgua-iwowv2x.webp",
+        "assets/posts/web-lleva-pasapalabra-a-tu-aula-con-rosco-lab-mx9bvgda-mx9bvgym-woazxki.webp"
+      ]
     }
   ],
   "hiddenIds": [
@@ -175,5 +199,5 @@
     "intro-project",
     "intro-prompt"
   ],
-  "updatedAt": "2026-11-30T19:23:26.223Z"
+  "updatedAt": "2026-12-04T18:39:26.878Z"
 }
